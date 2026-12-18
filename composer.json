@@ -1,0 +1,8 @@
+{
+    "name": "epsilon-software/lbb-template-contract",
+    "description": "LBB definition: the template engine contract (facade and driver interfaces)",
+    "type": "library",
+    "license": "MIT",
+    "require": {"php": ">=8.2"},
+    "autoload": {"psr-4": {"Epsilon\\Lbb\\Template\\Contract\\": "src/"}}
+}
